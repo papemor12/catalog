@@ -1,0 +1,44 @@
+[tool.poetry]
+name = "datacatalog"
+version = "0.1.0"
+description = ""
+authors = ["Arnaud Dailler <arnaud.dailler@socotec.com>"]
+readme = "README.md"
+packages = [{ include = "datalake_socotec", from = "src" }]
+
+[tool.poetry.scripts]
+lint = "scripts.lint:lint"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyyaml = "^6.0.2"
+ruff = "^0.9.9"
+databricks-dlt = "^0.3.0"
+python-dotenv = "^1.1.0"
+ipykernel = "^6.29.5"
+jinja2 = "^3.1.6"
+Office365-REST-Python-Client = "^2.4.0"
+openpyxl = "^3.1.5"
+unidecode = "^1.4.0"
+paramiko = "^4.0.0"
+cryptography = "^43.0.1"
+
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.29.5"
+databricks-connect = "15.4.0"
+
+
+[tool.pylint.messages_control]
+disable = ["C0114"]
+
+[tool.ruff]
+line-length = 100  # Définit la longueur max des lignes
+
+[tool.ruff.lint]
+select = ["F401", "F841"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

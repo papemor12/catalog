@@ -1,0 +1,14 @@
+{
+  "comment": "Stores comprehensive client information for portfolio analysis, serving as a master reference table. Contains client identification details, business classification through NAF codes, decision center assignments, and segmentation data. Supports portfolio management by enabling client categorization, decision center mapping, and contract type tracking across different client segments within the gold-tier analytical framework.",
+  "columns": {
+    "client_code": "Unique identifier code for each client in the portfolio analysis system.",
+    "client_nom": "Full name or business name of the client.",
+    "centre_decision": "Decision center code responsible for managing this client relationship.",
+    "type_client_segment": "Client segmentation type based on business characteristics and portfolio classification.",
+    "type_centre_decision": "Category or type classification of the decision center handling the client.",
+    "segment": "Market segment classification for the client (retail, corporate, institutional, etc.).",
+    "client_naf": "NAF (French business activity) code indicating the client's primary industry sector.",
+    "centre_decision_nom": "Full name of the decision center responsible for client management.",
+    "type_contrat": "Contract type or agreement classification governing the client relationship."
+  }
+}

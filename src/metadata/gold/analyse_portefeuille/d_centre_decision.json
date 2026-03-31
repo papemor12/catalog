@@ -1,0 +1,9 @@
+{
+  "comment": "Stores client information mapped to their assigned decision centers within the portfolio analysis system. Links client codes and names to specific decision center identifiers and names, enabling portfolio management and analysis to be organized by decision-making units. Serves as a reference table for routing client-related decisions and reporting to appropriate organizational centers.",
+  "columns": {
+    "client_code": "Unique identifier code for the client",
+    "client_nom": "Client's full name or company name",
+    "centre_decision": "Decision center identifier or code",
+    "centre_decision_nom": "Name of the decision center"
+  }
+}

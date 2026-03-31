@@ -1,0 +1,90 @@
+# This is a Databricks asset bundle definition for Datalake-Socotec.
+# The Databricks extension requires databricks.yml configuration file.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+
+bundle:
+  name: matstore
+
+include:
+  - resources/*.yml
+
+artifacts:
+  default:
+    type: whl
+    build: poetry build
+
+variables: 
+  development:
+    default: true
+    description: 'Whether the pipeline is in development mode.'
+  env: 
+    default: 'dev'
+    description: 'The environment for the pipeline can be dev, rct or prod'
+  pause:
+    default: 'PAUSED'
+    description: 'Whether to pause all the pipeline in the bundle'
+  silver_catalog:
+    default: 'silver'
+    description: 'The catalog for the silver layer'
+  bronze_catalog:
+    default: 'bronze'
+    description: 'The catalog for the bronze layer'
+  gold_catalog:
+    default: 'gold'
+    description: 'The catalog for the gold layer'
+  availability:
+    default: 'SPOT_WITH_FALLBACK'
+    description: 'Availability type of the instances used in the job clusters. Can be SPOT_WITH_FALLBACK, ON_DEMAND or SPOT_ONLY.'
+  data_security_mode:
+    default: 'USER_ISOLATION'
+    description: 'Data security mode for the job clusters. Can be USER_ISOLATION, SINGLE_USER or NONE.'
+
+targets:
+  dev:
+    variables:     
+      development: true
+      env: 'dev'
+      availability: 'SPOT_WITH_FALLBACK'
+      data_security_mode: 'USER_ISOLATION'
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-4fa78e49-3d1d.cloud.databricks.com
+
+  dev-2:
+    variables:     
+      development: true
+      env: 'dev-2'
+      availability: 'SPOT_WITH_FALLBACK'
+      data_security_mode: 'USER_ISOLATION'
+    mode: development
+    default: false
+    workspace:
+      host: https://dbc-4fa78e49-3d1d.cloud.databricks.com
+
+  rct:
+    variables:
+      development: false
+      env: 'rct'
+      availability: 'SPOT_WITH_FALLBACK'
+      data_security_mode: 'USER_ISOLATION'
+    mode: development
+    default: false
+    workspace:
+      host: https://dbc-ee9e3fa6-d372.cloud.databricks.com
+
+  prod:
+    variables:
+      development: false
+      availability: 'ON_DEMAND'
+      data_security_mode: 'SINGLE_USER'
+      env: 'prod'
+      pause: 'UNPAUSED'
+      silver_catalog: 'prod-silver'
+      bronze_catalog: 'prod-bronze'
+      gold_catalog: 'prod-gold'
+    mode: production
+    default: false
+    workspace:
+      host: https://dbc-9f04842a-0c61.cloud.databricks.com
+      root_path: '/pipelines/prod/'

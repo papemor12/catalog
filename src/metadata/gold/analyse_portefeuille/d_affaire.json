@@ -1,0 +1,12 @@
+{
+  "comment": "Stores business deal information within the portfolio analysis framework, serving as a central repository for tracking client relationships and decision-making structures. Links deal numbers to client details while capturing the decision center hierarchy and contract types. Enables analysis of business portfolios by organizing deals according to their associated clients, decision-making entities, and contractual arrangements for comprehensive portfolio management and reporting.",
+  "columns": {
+    "numero_affaire": "Unique identifier for each business deal or transaction",
+    "client_code": "Unique code assigned to identify the client",
+    "client_nom": "Full name of the client or customer",
+    "centre_decision": "Decision center identifier responsible for the deal",
+    "type_centre_decision": "Category or type of the decision center",
+    "centre_decision_nom": "Name of the decision center handling the deal",
+    "type_contrat": "Contract type or category for the business deal"
+  }
+}

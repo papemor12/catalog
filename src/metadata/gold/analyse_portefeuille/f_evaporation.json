@@ -1,0 +1,28 @@
+{
+  "comment": "Tracks business evaporation metrics by analyzing contract performance across sales lines, measuring planned versus actual production units and revenue. Supports portfolio analysis by monitoring remaining production requirements, invoiced amounts, and client relationships. Enables decision-making through comprehensive tracking of contract fulfillment rates, financial performance, and operational efficiency across agencies and production sites.",
+  "columns": {
+    "n_affaire": "Business case or deal number identifier.",
+    "type_contrat": "Contract type classification.",
+    "code_mission": "Mission or project code identifier.",
+    "n_ligne_de_vente": "Sales line item number.",
+    "periode_de_programation": "Programming or scheduling period.",
+    "um_prevues": "Planned or forecasted units of measure.",
+    "um_programmee": "Programmed or scheduled units of measure.",
+    "um_realisees": "Actual completed units of measure.",
+    "um_restant_a_produire": "Remaining units of measure to produce.",
+    "montant_ht_facture_sur_la_periode": "Invoice amount excluding tax for the period.",
+    "devise": "Currency code for monetary amounts.",
+    "code_agence": "Agency or branch office code.",
+    "code_site_de_production": "Production site location code.",
+    "nom_du_client": "Client or customer name.",
+    "n_de_client": "Client or customer number identifier.",
+    "type_client": "Client type or category classification.",
+    "centre_de_decision": "Decision center code identifier.",
+    "centre_decision_nom": "Decision center name or description.",
+    "montant_lv_ht_reevalue": "Revalued sales line amount excluding tax.",
+    "n_ligne_homme": "Human resource or personnel line number.",
+    "id": "Unique record identifier or primary key.",
+    "annee": "Year of the record or transaction.",
+    "etat": "Status or state of the record."
+  }
+}

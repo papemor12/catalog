@@ -1,0 +1,25 @@
+{
+  "comment": "Stores the complete hierarchical structure of the French NAF (Nomenclature d'Activités Françaises) classification system for economic activities. Contains five organizational levels - section, division, group, class, and subclass - with corresponding codes and names in multiple character lengths (full, 65-character, and 40-character versions) to support portfolio analysis and business activity categorization within the gold data catalog.",
+  "columns": {
+    "code_section": "Unique identifier code for NAF economic activity section level.",
+    "nom_section": "Full name of the NAF economic activity section.",
+    "nom_section_65_car": "Section name truncated to maximum 65 characters for display.",
+    "nom_section_40_car": "Section name truncated to maximum 40 characters for display.",
+    "code_division": "Unique identifier code for NAF economic activity division level.",
+    "nom_division": "Full name of the NAF economic activity division.",
+    "nom_division_65_car": "Division name truncated to maximum 65 characters for display.",
+    "nom_division_40_car": "Division name truncated to maximum 40 characters for display.",
+    "code_groupe": "Unique identifier code for NAF economic activity group level.",
+    "nom_groupe": "Full name of the NAF economic activity group.",
+    "nom_groupe_65_car": "Group name truncated to maximum 65 characters for display.",
+    "nom_groupe_40_car": "Group name truncated to maximum 40 characters for display.",
+    "code_classe": "Unique identifier code for NAF economic activity class level.",
+    "nom_classe": "Full name of the NAF economic activity class.",
+    "nom_classe_65_car": "Class name truncated to maximum 65 characters for display.",
+    "nom_classe_40_car": "Class name truncated to maximum 40 characters for display.",
+    "code_sous_classe": "Unique identifier code for NAF economic activity subclass level.",
+    "nom_sous_classe": "Full name of the NAF economic activity subclass.",
+    "nom_sous_classe_65_car": "Subclass name truncated to maximum 65 characters for display.",
+    "nom_sous_classe_40_car": "Subclass name truncated to maximum 40 characters for display."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "comment": "Serves as a reference dimension table storing client type classifications within the portfolio analysis framework. Acts as a lookup table that categorizes clients into distinct types, enabling consistent client segmentation and classification across portfolio management processes. Supports data normalization by providing standardized client type definitions that can be referenced by other tables in the analytical system.",
+  "columns": {
+    "index": "Unique identifier or row number for each client type record.",
+    "type_client": "Classification or category defining the specific type of client."
+  }
+}

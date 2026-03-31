@@ -1,0 +1,9 @@
+{
+  "comment": "Serves as a reference dimension table storing mission codes and their associated metadata within the portfolio analysis framework. Contains standardized mission identifiers linked to specific domains, along with both short and long descriptive labels. Enables consistent categorization and reporting of missions across the portfolio, supporting analytical queries that require mission-level grouping and detailed mission descriptions for business users.",
+  "columns": {
+    "CODE_MISSION": "Unique alphanumeric code identifying the mission.",
+    "DOMAINE": "Business domain or field of expertise.",
+    "LIBELLE_COURT": "Short descriptive label for the mission.",
+    "LIBELLE_LONG": "Extended descriptive label for the mission."
+  }
+}

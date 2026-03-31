@@ -1,0 +1,7 @@
+{
+  "comment": "Serves as a reference table for mission domains within the portfolio analysis framework. Stores standardized domain codes and their corresponding descriptive names, enabling consistent categorization and classification of missions across the organization. Functions as a lookup table to maintain data integrity and provide meaningful labels for domain-related analysis and reporting within the gold data catalog.",
+  "columns": {
+    "code_domaine": "Unique identifier code for the mission domain",
+    "nom_domaine": "Name or title of the mission domain"
+  }
+}

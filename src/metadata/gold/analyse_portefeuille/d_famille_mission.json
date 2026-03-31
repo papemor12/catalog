@@ -1,0 +1,7 @@
+{
+  "comment": "Serves as a reference dimension table storing mission family classifications within the portfolio analysis framework. Contains standardized family codes and their corresponding descriptive labels, enabling categorization and grouping of missions for analytical purposes. Acts as a lookup table to maintain consistent mission family terminology and support hierarchical reporting structures in portfolio management processes.",
+  "columns": {
+    "code_famille": "Unique identifier code for mission family classification",
+    "libelle_famille": "Descriptive label or name for the mission family"
+  }
+}

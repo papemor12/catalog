@@ -1,0 +1,16 @@
+{
+  "comment": "Stores Net Promoter Score (NPS) survey data for portfolio analysis within a CRM context. Contains customer satisfaction scores linked to specific business deals, clients, and missions, with geographical coordinates for location-based analysis. Includes survey periods, customer feedback comments, and organizational groupings to enable comprehensive customer sentiment tracking and portfolio performance evaluation across different sites and time periods.",
+  "columns": {
+    "start_date": "Initial date when the NPS survey or measurement period began.",
+    "latitude": "Geographic latitude coordinate of the client or site location.",
+    "longitude": "Geographic longitude coordinate of the client or site location.",
+    "groupe": "Business group or division classification for organizational segmentation.",
+    "score": "Net Promoter Score value indicating customer satisfaction and loyalty.",
+    "affaire": "Business deal or project identifier associated with the NPS.",
+    "site_code": "Unique identifier code for the specific site or location.",
+    "client_code": "Unique identifier code for the client or customer.",
+    "mission_code": "Unique identifier code for the specific mission or engagement.",
+    "date": "Date when the NPS survey response was recorded or submitted.",
+    "nps_commentaire": "Customer feedback comments accompanying the Net Promoter Score rating."
+  }
+}

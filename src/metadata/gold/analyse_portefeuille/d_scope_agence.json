@@ -1,0 +1,10 @@
+{
+  "comment": "Serves as a reference dimension table defining organizational hierarchy and scope boundaries for portfolio analysis. Maps individual agencies to their parent business poles through codes and names, while establishing analytical scope parameters. Enables filtering, grouping, and aggregation of portfolio data by organizational units, supporting management reporting and performance analysis across different levels of the business structure.",
+  "columns": {
+    "code_agence": "Unique identifier code for the organizational unit.",
+    "nom_agence": "Name of the organizational unit.",
+    "code_pole": "Unique identifier code for the pole.",
+    "nom_pole": "Name of the pole.",
+    "scope": "Defines the operational or geographical boundary for agency analysis and portfolio management."
+  }
+}

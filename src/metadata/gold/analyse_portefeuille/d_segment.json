@@ -1,0 +1,9 @@
+{
+  "comment": "Stores client segmentation data within the portfolio analysis framework. Serves as a reference table linking clients to their assigned segments through family codes, enabling portfolio managers to categorize and analyze client relationships based on business segments. Supports strategic decision-making by providing the foundational data structure for segment-based portfolio performance evaluation and client classification workflows.",
+  "columns": {
+    "code_client": "Unique identifier code for each client in the portfolio analysis system.",
+    "nom_client": "Client name or company designation for identification purposes.",
+    "code_famille": "Family or category code grouping related clients together.",
+    "segment": "Business segment classification defining client's market category or type."
+  }
+}
